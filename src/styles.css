@@ -4,8 +4,16 @@
   color: #333;
 }
 
+.servcont {
+  display: flex;
+}
+
+.contactcontain {
+  display: flex;
+}
+
 .container {
-  width: 90%;
+  width: 100%;
   max-width: 1100px;
   margin: 0 auto;
 }
@@ -16,15 +24,13 @@ nav ul {
   list-style: none;
 }
 
+footer {
+  display: flex;
+  justify-content: space-around;
+  margin: auto;
+}
+
 img {
   max-width: 100%;
   height: auto;
-}
-
-.horloge {
-  font-size: 1.3rem;
-}
-
-.horloge span {
-  color: red;
 }

@@ -7,16 +7,19 @@ const Nav = () => {
       <nav>
         <ul>
           <li>
-            <Link to="/">Accueil</Link>
+            <Link to="/">HOME</Link>
           </li>
           <li>
-            <Link to="/apropos">Qui suis-je ?</Link>
+            <Link to="/services">SERVICES</Link>
           </li>
           <li>
-            <Link to="/horloge">Horloge</Link>
+            <Link to="/portfolio">PORTFOLIO</Link>
           </li>
           <li>
-            <Link to="/contact">Me contacter</Link>
+            <Link to="/contact">CONTACT</Link>
+          </li>
+          <li>
+            <Link to="/legal">MENTIONS LEGALES</Link>
           </li>
         </ul>
       </nav>

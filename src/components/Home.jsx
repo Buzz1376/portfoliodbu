@@ -3,9 +3,21 @@ import React from "react";
 const Home = () => {
   return (
     <main className="container">
-      <h1>Page d'accueil</h1>
-      <img src="img/digital.jpg" alt="Développement web" />
-      <p>Bienvenue sur ma page d'accueil !</p>
+      <h1>Bonjour, je suis John Doe</h1>
+      <h2>Développeur Web full-stack</h2>
+      <img src="Images/hero-bg.jpg" alt="Développement web" />
+      <div class="row">
+        <article class="col-md-6">
+        <h1>A Propos</h1>
+        <img src="Images/john-doe-about.jpg" alt="Développement web" />
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit.</p>
+        <p>Rem pariatur ipsa incidunt reprehenderit vero quo nobis dolor vel, 
+        officia hic quibusdam labore dignissimos doloremque inventore, quae sapiente beatae? Asperiores, necessitatibus.</p>
+        </article>
+        <article class="col-md-6">
+        <h1>Mes Compétences</h1>
+        </article>
+      </div>
     </main>
   );
 };
