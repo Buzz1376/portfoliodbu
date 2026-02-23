@@ -26,12 +26,12 @@ const Contact = () => {
 					</form>
       </div>
       <div class="col-md-6">
-      <h1>Mes Coordonnées</h1>
-      <address>
-        <h2>John Doe</h2>
-        <p>40 rue Laure Diebold, 69009 Lyon, France</p>
-        <p>Téléphone : 1020304050</p>
-      </address>
+        <h1>Mes Coordonnées</h1>
+        <address>
+          <h2>John Doe</h2>
+          <p>40 rue Laure Diebold, 69009 Lyon, France</p>
+          <p>Téléphone : 1020304050</p>
+        </address>
       </div>
     </main>
   );
