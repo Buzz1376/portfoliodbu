@@ -4,7 +4,7 @@ import Nav from "./components/Nav";
 import Home from "./components/Home";
 import Services from "./components/Services";
 import Portfolio from "./components/Portfolio";
-import Contact from "./components/contact";
+import Contact from "./components/Contact";
 import Legal from "./components/Legal";
 
 import "./styles.css";

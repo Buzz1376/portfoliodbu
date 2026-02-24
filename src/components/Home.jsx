@@ -3,8 +3,10 @@ import React from "react";
 const Home = () => {
   return (
     <main className="container">
-      <h1>Bonjour, je suis John Doe</h1>
-      <h2 class="desc">Développeur Web full-stack</h2>
+      <div class="position">
+        <h1 class="text-light">Bonjour, je suis John Doe</h1>
+        <h2 class="desc text-light">Développeur Web full-stack</h2>
+      </div>
       <img src="Images/hero-bg.jpg" alt="Développement web" />
         <div class="row">
           <article class="col-md-6">
@@ -18,7 +20,7 @@ const Home = () => {
           <article class="col-md-6">
             <h2>Mes Compétences</h2>
           </article>
-      </div>
+        </div>
     </main>
   );
 };
