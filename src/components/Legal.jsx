@@ -4,7 +4,7 @@ const Legal = () => {
   return (
     <main className="container">
       <h1>Mentions Légales</h1>
-      <p>Bienvenue sur ma page Mentions Légales</p>
+      <p class="desc">Bienvenue sur ma page Mentions Légales</p>
     </main>
   );
 };
