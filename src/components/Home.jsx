@@ -19,6 +19,56 @@ const Home = () => {
           </article>
           <article class="col-md-6">
             <h2>Mes Compétences</h2>
+            <div class="skills">
+              <div class="RateTxt">HTML</div>
+                    <div>
+                        <span class="star">&#9733;</span>
+                        <span class="star">&#9733;</span>
+                        <span class="star">&#9733;</span>
+                        <span class="star">&#9734;</span>
+                        <span class="star">&#9734;</span>
+                    </div>
+                </div>
+            <div class="skills">
+              <div class="RateTxt">CSS</div>
+                    <div>
+                        <span class="star">&#9733;</span>
+                        <span class="star">&#9733;</span>
+                        <span class="star">&#9733;</span>
+                        <span class="star">&#9734;</span>
+                        <span class="star">&#9734;</span>
+                    </div>
+              </div>
+            <div class="skills">      
+              <div class="RateTxt">Javascript</div>
+                    <div>
+                        <span class="star">&#9733;</span>
+                        <span class="star">&#9734;</span>
+                        <span class="star">&#9734;</span>
+                        <span class="star">&#9734;</span>
+                        <span class="star">&#9734;</span>
+                    </div>
+              </div>
+            <div class="skills">      
+              <div class="RateTxt">PHP</div>
+                    <div>
+                        <span class="star">&#9733;</span>
+                        <span class="star">&#9734;</span>
+                        <span class="star">&#9734;</span>
+                        <span class="star">&#9734;</span>
+                        <span class="star">&#9734;</span>
+                    </div>
+              </div>
+              <div class="skills">      
+              <div class="RateTxt">React JS</div>
+                    <div>
+                        <span class="star">&#9733;</span>
+                        <span class="star">&#9734;</span>
+                        <span class="star">&#9734;</span>
+                        <span class="star">&#9734;</span>
+                        <span class="star">&#9734;</span>
+                    </div>
+              </div>
           </article>
         </div>
     </main>

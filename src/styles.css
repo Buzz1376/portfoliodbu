@@ -22,13 +22,24 @@ nav ul {
   width: 100%;
   max-width: 1100px;
   margin: 0 auto;
-  text-align: center;
+  text-align: start;
 }
 
 .position {
   display: flex;
   flex-direction: column;
   position: absolute;
+}
+
+/*Compétences*/
+.skills{
+    display: flex;
+    justify-content: space-between;
+}
+
+/*Système de notation par étoiles*/
+.star{
+    font-size: 1.2em;
 }
 
 .container2{
@@ -56,3 +67,4 @@ img {
   max-width: 100%;
   height: auto;
 }
+

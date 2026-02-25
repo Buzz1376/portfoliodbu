@@ -3,7 +3,9 @@ import React from "react";
 const Services = () => {
   return (
     <main className="container">
+      <img src="Images/banner.jpg" alt="Développement web" />
       <h1>Mon offre de services</h1>
+      <p class="desc">Voici les prestations sur lesquelles je peux intervenir</p>
         <div class="row">
             <section class="col-md-4">
               <h2>UX Design</h2>
