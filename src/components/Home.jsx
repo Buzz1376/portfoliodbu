@@ -3,7 +3,7 @@ import React from "react";
 const Home = () => {
   return (
     <main className="container">
-      <div class="position">
+      <div className="position">
         <h1 class="text-light">Bonjour, je suis John Doe</h1>
         <h2 class="desc text-light">Développeur Web full-stack</h2>
       </div>
@@ -19,54 +19,54 @@ const Home = () => {
           </article>
           <article class="col-md-6">
             <h2>Mes Compétences</h2>
-            <div class="skills">
-              <div class="RateTxt">HTML</div>
+            <div className="skills">
+              <div className="RateTxt">HTML</div>
                     <div>
-                        <span class="star">&#9733;</span>
-                        <span class="star">&#9733;</span>
-                        <span class="star">&#9733;</span>
-                        <span class="star">&#9734;</span>
-                        <span class="star">&#9734;</span>
+                        <span className="star">&#9733;</span>
+                        <span className="star">&#9733;</span>
+                        <span className="star">&#9733;</span>
+                        <span className="star">&#9734;</span>
+                        <span className="star">&#9734;</span>
                     </div>
                 </div>
-            <div class="skills">
-              <div class="RateTxt">CSS</div>
+            <div className="skills">
+              <div className="RateTxt">CSS</div>
                     <div>
-                        <span class="star">&#9733;</span>
-                        <span class="star">&#9733;</span>
-                        <span class="star">&#9733;</span>
-                        <span class="star">&#9734;</span>
-                        <span class="star">&#9734;</span>
+                        <span className="star">&#9733;</span>
+                        <span className="star">&#9733;</span>
+                        <span className="star">&#9733;</span>
+                        <span className="star">&#9734;</span>
+                        <span className="star">&#9734;</span>
                     </div>
               </div>
-            <div class="skills">      
-              <div class="RateTxt">Javascript</div>
+            <div className="skills">      
+              <div className="RateTxt">Javascript</div>
                     <div>
-                        <span class="star">&#9733;</span>
-                        <span class="star">&#9734;</span>
-                        <span class="star">&#9734;</span>
-                        <span class="star">&#9734;</span>
-                        <span class="star">&#9734;</span>
+                        <span className="star">&#9733;</span>
+                        <span className="star">&#9734;</span>
+                        <span className="star">&#9734;</span>
+                        <span className="star">&#9734;</span>
+                        <span className="star">&#9734;</span>
                     </div>
               </div>
-            <div class="skills">      
-              <div class="RateTxt">PHP</div>
+            <div className="skills">      
+              <div className="RateTxt">PHP</div>
                     <div>
-                        <span class="star">&#9733;</span>
-                        <span class="star">&#9734;</span>
-                        <span class="star">&#9734;</span>
-                        <span class="star">&#9734;</span>
-                        <span class="star">&#9734;</span>
+                        <span className="star">&#9733;</span>
+                        <span className="star">&#9734;</span>
+                        <span className="star">&#9734;</span>
+                        <span className="star">&#9734;</span>
+                        <span className="star">&#9734;</span>
                     </div>
               </div>
-              <div class="skills">      
-              <div class="RateTxt">React JS</div>
+              <div className="skills">      
+              <div className="RateTxt">React JS</div>
                     <div>
-                        <span class="star">&#9733;</span>
-                        <span class="star">&#9734;</span>
-                        <span class="star">&#9734;</span>
-                        <span class="star">&#9734;</span>
-                        <span class="star">&#9734;</span>
+                        <span className="star">&#9733;</span>
+                        <span className="star">&#9734;</span>
+                        <span className="star">&#9734;</span>
+                        <span className="star">&#9734;</span>
+                        <span className="star">&#9734;</span>
                     </div>
               </div>
           </article>
