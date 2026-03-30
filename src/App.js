@@ -6,6 +6,7 @@ import Services from "./components/Services";
 import Portfolio from "./components/Portfolio";
 import Contact from "./components/Contact";
 import Legal from "./components/Legal";
+import Footer from "./components/Footer";
 
 import "./styles.css";
 
@@ -20,6 +21,7 @@ export default function App() {
         <Route path="/contact" element={<Contact />} />
         <Route path="/legal" element={<Legal />} />
       </Routes>
+      <Footer/>
     </div>
   );
 }
