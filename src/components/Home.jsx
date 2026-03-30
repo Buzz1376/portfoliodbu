@@ -8,7 +8,7 @@ const Home = () => {
         <h2 class="desc text-light">Développeur Web full-stack</h2>
       </div>
       <img src="Images/hero-bg.jpg" alt="Développement web" />
-        <div class="row">
+        <div class="row border">
           <article class="col-md-6">
             <h2>A Propos</h2>
             <img src="Images/john-doe-about.jpg" alt="Développement web" />

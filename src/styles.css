@@ -52,6 +52,10 @@ h1 {
   text-align: center;
 }
 
+.row .border {
+  display: block;
+}
+
 .desc {
   text-align: center;
 }
@@ -59,7 +63,7 @@ h1 {
 footer {
   display: flex;
   justify-content: space-around;
-  margin: 0 auto;
+  margin: 2rem auto;
 }
 
 section ul {
@@ -70,5 +74,6 @@ section ul {
 img {
   max-width: 100%;
   height: auto;
+  margin-bottom: 2rem;
 }
 
