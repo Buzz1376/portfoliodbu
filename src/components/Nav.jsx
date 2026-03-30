@@ -13,19 +13,19 @@ const Nav = () => {
               <div class="collapse navbar-collapse" id="navbarResponsive">
                   <ul class="navbar-nav ms-auto">
                     <li>
-                      <Link to="/" >Home</Link>
+                      <Link to="/" class="text-light">Home</Link>
                     </li>
                     <li>
-                      <Link to="/services">Services</Link>
+                      <Link to="/services" class="text-light">Services</Link>
                     </li>
                     <li>
-                      <Link to="/portfolio">Portfolio</Link>
+                      <Link to="/portfolio" class="text-light">Portfolio</Link>
                     </li>
                     <li>
-                      <Link to="/contact">Contact</Link>
+                      <Link to="/contact" class="text-light">Contact</Link>
                     </li>
                     <li>
-                      <Link to="/legal">Mentions légales</Link>
+                      <Link to="/legal" class="text-light">Mentions légales</Link>
                     </li>
                   </ul>
                 </div>
